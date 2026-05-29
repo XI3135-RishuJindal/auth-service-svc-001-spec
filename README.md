@@ -9,6 +9,10 @@ These files describe service behavior, API contracts, and implementation tasks.
 - `openspec/changes/auth-service-svc-001/specs/spec.md`
 - `openspec/changes/auth-service-svc-001/design.md`
 - `openspec/changes/auth-service-svc-001/tasks.md`
+- `.specify/memory/constitution.md`
+- `specs/auth-service-svc-001/spec.md`
+- `specs/auth-service-svc-001/plan.md`
+- `specs/auth-service-svc-001/tasks.md`
 
 ## Next steps
 - Review `proposal.md`, `specs/spec.md`, and `tasks.md` under `openspec/changes/`.
